@@ -1,0 +1,86 @@
+.contact {
+  padding: 2rem;
+
+  &__content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  &__content-form {
+    flex: 1;
+    min-width: 300px;
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    &-group {
+      margin-bottom: 1.5rem;
+
+      label {
+        display: block;
+        margin-bottom: 0.5rem;
+        font-weight: bold;
+        color: #333;
+      }
+
+      input,
+      textarea {
+        width: 100%;
+        padding: 0.75rem;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 1rem;
+        transition: border-color 0.3s;
+
+        &:focus {
+          outline: none;
+          border-color: #007bff;
+        }
+      }
+
+      textarea {
+        resize: vertical;
+        min-height: 120px;
+      }
+    }
+  }
+
+  &__content-details {
+    flex: 1;
+    min-width: 300px;
+
+    h3 {
+      color: #333;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      color: #666;
+      line-height: 1.6;
+      margin-bottom: 2rem;
+    }
+
+    &-info {
+      .info-item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 1rem;
+
+        i {
+          margin-right: 1rem;
+          color: #007bff;
+          font-size: 1.2rem;
+        }
+
+        span {
+          color: #333;
+        }
+      }
+    }
+  }
+}

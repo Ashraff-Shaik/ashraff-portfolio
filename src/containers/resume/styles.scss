@@ -1,0 +1,65 @@
+.resume {
+  padding: 2rem;
+
+  &__content {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  &__content-education,
+  &__content-experience,
+  &__content-certifications {
+    margin-bottom: 3rem;
+
+    &-title {
+      font-size: 1.8rem;
+      color: #333;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid #007bff;
+      padding-bottom: 0.5rem;
+    }
+  }
+
+  &__content-education-item,
+  &__content-experience-item {
+    background-color: #f4f4f4;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+
+    h4 {
+      margin: 0 0 0.5rem 0;
+      color: #333;
+    }
+
+    p {
+      margin: 0.25rem 0;
+      color: #666;
+    }
+
+    ul {
+      margin: 1rem 0 0 0;
+      padding-left: 1.5rem;
+
+      li {
+        margin-bottom: 0.5rem;
+        color: #666;
+      }
+    }
+  }
+
+  &__content-certifications {
+    ul {
+      list-style: none;
+      padding: 0;
+
+      li {
+        background-color: #f4f4f4;
+        padding: 1rem;
+        border-radius: 8px;
+        margin-bottom: 0.5rem;
+        color: #333;
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+.skills {
+  padding: 2rem;
+
+  &__content {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  &__content-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  &__content-wrapper-item {
+    &-label {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.5rem;
+
+      p {
+        margin: 0;
+        font-weight: bold;
+        color: #333;
+      }
+    }
+
+    &-progress {
+      background-color: #e9ecef;
+      border-radius: 4px;
+      height: 20px;
+      overflow: hidden;
+
+      &-bar {
+        background-color: #007bff;
+        height: 100%;
+        transition: width 0.3s ease;
+      }
+    }
+  }
+}
